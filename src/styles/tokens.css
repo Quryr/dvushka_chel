@@ -1,0 +1,203 @@
+/* Hallmark · v2.0.0 · theme: custom · idea: "Архитектурный альбом реализованных интерьеров DVUSHKA.CHEL и интерактивная ведомость на бесплатный замер и смету" · vibe: "тёплый известняк, травертин, шалфейная стена, дымчатый орех, журнальная антиква Spectral и чистая чертёжная сетка" · posture: quiet · axes: light/serif-editorial/warm · paper: oklch(95.2% 0.011 88) · accent: oklch(38.5% 0.064 146) · faces: Spectral, Manrope · hero: редакционный архитектурный постер с асимметричным диптихом реальных интерьеров · nav: светлая минималистичная рейка с логотипом, разделами и телефоном · footer: тёплый графитовый блок с офисом на Курчатова 5В и каналами связи · job: book */
+/* Hallmark · pre-emit critique: P5 H5 E5 S5 R5 V5 · weakest: none, отброшен split-hero и тёмный техно-стиль; собрана уникальная светлая архитектурная палитра напрямую из реальных фото объекта на ламинате «ёлочкой» и шалфейных стенах */
+
+@font-face {
+  font-family: "Spectral";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../../public/fonts/spectral-cyrillic-500.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116, U+20BD;
+}
+@font-face {
+  font-family: "Spectral";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../../public/fonts/spectral-cyrillic-ext-500.woff2") format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: "Spectral";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../../public/fonts/spectral-latin-500.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Spectral";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../../public/fonts/spectral-cyrillic-600.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116, U+20BD;
+}
+@font-face {
+  font-family: "Spectral";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../../public/fonts/spectral-cyrillic-ext-600.woff2") format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: "Spectral";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../../public/fonts/spectral-latin-600.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../public/fonts/manrope-cyrillic-400.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116, U+20BD;
+}
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../public/fonts/manrope-cyrillic-ext-400.woff2") format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 400;
+  font-display: swap;
+  src: url("../../public/fonts/manrope-latin-400.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../../public/fonts/manrope-cyrillic-500.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116, U+20BD;
+}
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../../public/fonts/manrope-cyrillic-ext-500.woff2") format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 500;
+  font-display: swap;
+  src: url("../../public/fonts/manrope-latin-500.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../../public/fonts/manrope-cyrillic-600.woff2") format("woff2");
+  unicode-range: U+0301, U+0400-045F, U+0490-0491, U+04B0-04B1, U+2116, U+20BD;
+}
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../../public/fonts/manrope-cyrillic-ext-600.woff2") format("woff2");
+  unicode-range: U+0460-052F, U+1C80-1C8A, U+20B4, U+2DE0-2DFF, U+A640-A69F, U+FE2E-FE2F;
+}
+@font-face {
+  font-family: "Manrope";
+  font-style: normal;
+  font-weight: 600;
+  font-display: swap;
+  src: url("../../public/fonts/manrope-latin-600.woff2") format("woff2");
+  unicode-range: U+0000-00FF, U+0131, U+0152-0153, U+02BB-02BC, U+02C6, U+02DA, U+02DC, U+0304, U+0308, U+0329, U+2000-206F, U+20AC, U+2122, U+2191, U+2193, U+2212, U+2215, U+FEFF, U+FFFD;
+}
+
+:root {
+  /* Warm Architectural Limestone & Travertine Sheet */
+  --color-stone: oklch(95.2% 0.011 88);
+  --color-stone-2: oklch(90.6% 0.015 86);
+  --color-stone-3: oklch(86.2% 0.018 84);
+  --color-ink: oklch(19.5% 0.010 70);
+  --color-ink-muted: oklch(42% 0.012 72);
+  --color-rule: oklch(80.5% 0.014 84);
+  --color-rule-strong: oklch(28% 0.012 72);
+
+  /* Smoked Walnut Architectural Craft Stage & Footer */
+  --color-walnut: oklch(18.5% 0.014 68);
+  --color-walnut-2: oklch(23.5% 0.016 68);
+  --color-walnut-ink: oklch(95% 0.010 86);
+  --color-walnut-muted: oklch(74% 0.012 82);
+  --color-walnut-rule: oklch(31% 0.016 70);
+
+  /* Signature Architectural Sage-Olive Accent (from real interior walls) */
+  --color-sage: oklch(38.5% 0.064 146);
+  --color-sage-hover: oklch(33% 0.064 146);
+  --color-sage-soft: oklch(38.5% 0.064 146 / 0.11);
+  --color-sage-ink: oklch(97.5% 0.008 92);
+  --color-sage-light: oklch(68% 0.075 144);
+
+  /* Focus & Overlays */
+  --color-focus: oklch(38.5% 0.064 146);
+  --color-focus-dark: oklch(74% 0.075 144);
+  --color-backdrop: oklch(14% 0.010 70 / 0.72);
+  --color-img-outline: oklch(0 0 0 / 0.08);
+  --color-img-outline-dark: oklch(1 0 0 / 0.1);
+
+  /* Typography */
+  --font-display: "Spectral", Georgia, serif;
+  --font-body: "Manrope", ui-sans-serif, system-ui, sans-serif;
+
+  --text-hero: clamp(2.25rem, 5.2vw, 4.5rem);
+  --text-section: clamp(1.75rem, 3.2vw, 2.75rem);
+  --text-card: clamp(1.25rem, 1.8vw, 1.55rem);
+  --text-body: 1rem;
+  --text-ui: 0.9375rem;
+  --text-meta: 0.875rem;
+
+  /* 4px Architectural Spacing Scale */
+  --space-3xs: 2px;
+  --space-2xs: 4px;
+  --space-xs: 8px;
+  --space-sm: 12px;
+  --space-md: 16px;
+  --space-lg: 24px;
+  --space-xl: 40px;
+  --space-2xl: 64px;
+  --space-3xl: 88px;
+
+  /* Subtle Architectural Radius */
+  --radius-sm: 4px;
+  --radius-md: 8px;
+
+  /* Layout */
+  --container-max: 1360px;
+  --gutter: clamp(16px, 3vw, 40px);
+  --banner-height: 68px;
+
+  --z-base: 1;
+  --z-raised: 10;
+  --z-sticky: 200;
+  --z-sticky-nav: 300;
+  --z-modal: 450;
+  --z-toast: 550;
+
+  /* Calm Architectural Motion (zero bounce) */
+  --ease-out: cubic-bezier(0.22, 1, 0.36, 1);
+  --dur-press: 140ms;
+  --dur-micro: 150ms;
+  --dur-short: 220ms;
+}
